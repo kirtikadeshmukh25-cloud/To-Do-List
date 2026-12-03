@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic To-Do · LocalStorage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="todo-card" id="todoCard">
+  <h1>
+    ✦ to-do
+    <span id="taskCounterBadge">0</span>
+  </h1>
+  <div class="subhead">tap enter or click to add · localstorage saved</div>
+
+  <div class="input-section">
+    <input type="text" id="taskInput" placeholder="e.g., design review" autofocus>
+    <button class="add-btn" id="addBtn">➕ Add</button>
+  </div>
+
+  <div class="status-bar">
+    <span class="counter" id="counterText">0 tasks</span>
+    <button class="clear-btn" id="clearAllBtn" title="delete all tasks">🗑️ clear all</button>
+  </div>
+
+  <ul class="todo-list" id="todoList"></ul>
+
+  <div class="footer-note">↻ saved locally</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
